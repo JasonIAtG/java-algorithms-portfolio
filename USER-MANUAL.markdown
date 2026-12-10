@@ -26,21 +26,39 @@ The application starts with an empty phonebook using the Simple Array implementa
 
 The main menu is called **TIRA Coders**. It contains the application's main operations.
 
+## 4. Phonebook Menu
+
+The main menu is called **TIRA Coders**. It contains the application's main operations.
+
 ### 4.1 Import JSON Phonebook
 
 1. Select **TIRA Coders → Import JSON phonebook**.
-2. Browse to the JSON phonebook file.
-3. Select the file and confirm.
+2. Browse to the project directory (repository root).
+3. Select the example JSON phonebook file located in the root directory.
+4. Confirm the selection.
 
 The application loads the selected phonebook into the currently selected phonebook implementation.
 
 If the file cannot be opened or loaded, an error message is displayed.
+
+**Note:** An example phonebook JSON files are included in the root directory of the project, so you can use it to try out the application.
 
 ### 4.2 Clear Phonebook
 
 Select **TIRA Coders → Clear Phonebook** to remove the current phonebook contents.
 
 Use this operation when you want to start with an empty phonebook.
+
+### 4.3 Select Phonebook Implementation
+
+The application supports two phonebook implementations:
+
+- **Simple Array phonebook:** Uses an array-based implementation.
+- **BST phonebook:** Uses a Binary Search Tree (BST).
+
+Select the desired implementation from the menu. The application switches the underlying data structure while transferring its observers to the new model.
+
+The BST-specific operations become available when the BST phonebook is selected.
 
 ### 4.3 Select Phonebook Implementation
 
@@ -74,8 +92,8 @@ This feature demonstrates queue-based data processing.
 ### 4.6 Count Code Words (hashtable)
 
 1. Select **TIRA Coders → Count Code Words (hashtable)**.
-2. Choose a directory containing source code files.
-3. The application processes the source code files and counts the words.
+2. Choose a **directory** containing source code files.
+3. The application processes the source code files inside the directory and counts the words.
 4. A window displays the most frequently occurring code words.
 
 The application displays up to 100 top words and reports the processing time in the console.
@@ -135,9 +153,7 @@ You can clear the phonebook at any time to remove its current contents.
 ### Application does not start
 
 - Check that a JDK is installed.
-- Check that `json-20240303.jar` exists in the project root.
 - Make sure the application was compiled successfully.
-- Make sure the resources in `src/main/resources` were copied to the output directory.
 
 ### JSON file cannot be imported
 
@@ -152,7 +168,7 @@ You can clear the phonebook at any time to remove its current contents.
 
 ### Code word counting does not produce results
 
-- Select a directory containing source code files.
+- Select a **directory** containing source code files.
 - Make sure the directory can be accessed by the application.
 
 ## 7. Dependencies
