@@ -6,7 +6,7 @@ This repository contains my implementations and exercises from the Data Structur
 
 The project demonstrates my practical experience with Java programming, data structures, algorithms, problem-solving, and performance analysis.
 
-## Source Code
+## Source Code, Launching the App and User Manual
 
 My implementations are located primarily in:
 
@@ -23,6 +23,8 @@ The main application file is **`TIRACodersApp.java`**.
 The course assignment report, including descriptions of the implemented tasks, solutions, and performance analysis, can be found here:
 
 https://github.com/JasonIAtG/java-algorithms-portfolio/blob/main/RAPORTTI.markdown
+
+User manual can be found in: https://github.com/JasonIAtG/java-algorithms-portfolio/blob/main/USER-MANUAL.markdown
 
 
 
