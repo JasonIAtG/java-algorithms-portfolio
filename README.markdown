@@ -128,7 +128,7 @@ Through these assignments, I gained practical experience in:
 - **Programming language:** Java
 - **Main focus:** Data structures, algorithms, and performance analysis
 
-# Below the original info on the repo created by Antti Juustila
+# Below is the original info on the repo created by Antti Juustila
 
 # TIRA-2024
 
