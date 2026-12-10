@@ -1,59 +1,87 @@
-## How to Download and Run the Application
+## Running TIRA Coders with Maven
 
-The TIRA Coders application can be downloaded and run locally on Windows.
+The application uses Apache Maven to compile the source code, manage dependencies, and package the application.
 
-### Requirements
+### 1. Prerequisites
 
-Before running the application, make sure you have:
+Install the following software:
 
-- Java JDK installed (including `javac`).
-- Git installed (optional, if downloading through Git).
-- Windows operating system.
+- **Java JDK 18 or newer**
+- **Apache Maven 3.8 or newer**
 
-You can verify your Java installation by opening Command Prompt and running:
+Verify the installations by opening Command Prompt or a terminal and running:
 
-```cmd
+```bash
 java -version
-javac -version
+mvn -version
 ```
 
-### Step 1: Download the Repository
+### 2. Download the project
 
-Clone the repository:
+Clone the GitHub repository:
 
-```cmd
+```bash
 git clone https://github.com/JasonIAtG/java-algorithms-portfolio.git
 ```
 
-Alternatively, download the repository as a ZIP file using GitHub's **Code → Download ZIP** option.
+Alternatively, download the repository as a ZIP file and extract it.
 
-### Step 2: Run the Application
+### 3. Open the project directory
 
-1. Open the downloaded project folder.
-2. Locate the `run.bat` file.
-3. Double-click `run.bat`.
-4. The script automatically compiles the Java source files, copies the required resources, and launches the application.
+Open Command Prompt or a terminal in the project root directory, where the `pom.xml` file is located.
 
-No manual compilation commands are required.
+### 4. Build the application
 
-### Main Application
+Run the following command:
 
-The main application class is:
+```bash
+mvn clean package -DskipTests
+```
 
-`oy.interact.tira.TIRACodersApp`
+Maven will:
+- Clean previous build files.
+- Compile the Java source files.
+- Download the required dependencies automatically.
+- Skip test execution.
+- Package the application into an executable JAR file.
 
-### Source Code
+### 5. Launch the application
 
-The application source code is located in:
+After a successful build, run:
 
-`src/main/java/oy/interact/tira/`
+```bash
+java -jar target/coders-1.0-SNAPSHOT-jar-with-dependencies.jar
+```
 
-The application also uses resources located in:
+The TIRA Coders desktop application should now open.
 
-`src/main/resources/`
+### 6. Troubleshooting
 
-### Troubleshooting
+**Maven command is not recognised**
 
-- If Java is not recognized, install a Java JDK and configure your PATH.
-- If compilation fails, check that all project files and the JSON library are present.
-- If the application does not start, check the error messages displayed in the command window.
+Make sure Apache Maven is installed and its `bin` directory is included in your system PATH.
+
+**Java version error**
+
+Make sure JDK 18 or newer is installed and Maven uses the correct Java installation.
+
+**Build fails**
+
+Check the error messages displayed by Maven. Make sure you are running the commands from the directory containing `pom.xml`.
+
+### Quick launch
+
+Once Java and Maven are installed, you can build and launch the application using these two commands:
+
+```bash
+mvn clean package -DskipTests
+java -jar target/coders-1.0-SNAPSHOT-jar-with-dependencies.jar
+```
+
+**Note:** The `-DskipTests` option skips running tests but still compiles the test source code.
+
+To run mvn with tests use: 
+```bash
+mvn clean package 
+java -jar target/coders-1.0-SNAPSHOT-jar-with-dependencies.jar
+```
